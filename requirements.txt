@@ -1,0 +1,7 @@
+# MBTI# 多维人格测绘系统 v3.0
+gradio>=6.0.0
+openai>=1.0.0
+pyyaml>=6.0
+matplotlib>=3.8.0
+numpy>=1.26.0
+python-dotenv>=1.0.0

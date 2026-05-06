@@ -1,0 +1,51 @@
+# MBTI# 基础维度定义
+# 每个维度 0-100 连续光谱
+
+dimensions:
+  - key: energy_source
+    label: 能量来源
+    left: 独处充电
+    right: 社交充电
+    description: 你从哪里获得能量——独处还是与人相处？
+
+  - key: decision_mode
+    label: 决策模式
+    left: 逻辑分析
+    right: 情感考量
+    description: 做决定时更依赖逻辑分析还是情感/价值观？
+
+  - key: social_resilience
+    label: 社交弹性
+    left: 慢热谨慎
+    right: 自来熟络
+    description: 进入新社交环境时，你多快能适应和打开自己？
+
+  - key: info_processing
+    label: 信息加工
+    left: 直觉整体
+    right: 细节导向
+    description: 处理信息时更关注整体图景还是具体细节？
+
+  - key: stress_response
+    label: 压力反应
+    left: 内化消化
+    right: 外化释放
+    description: 面对压力时倾向于独自消化还是向外表达？
+
+  - key: change_attitude
+    label: 变化态度
+    left: 稳定可靠
+    right: 拥抱变化
+    description: 面对变化时更追求稳定还是乐于尝试？
+
+  - key: conflict_style
+    label: 冲突风格
+    left: 回避妥协
+    right: 直面冲突
+    description: 遇到冲突时倾向于回避妥协还是直接面对？
+
+  - key: self_disclosure
+    label: 自我披露
+    left: 保留边界
+    right: 坦诚开放
+    description: 你如何分享自己的内心世界？
